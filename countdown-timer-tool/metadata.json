@@ -1,0 +1,5 @@
+{
+  "name": "Countdown Timer Tool",
+  "description": "A simple, fast, and responsive countdown timer website that allows users to count down to a specific future date and time.",
+  "requestFramePermissions": []
+}
